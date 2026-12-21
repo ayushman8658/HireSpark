@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     // ...
-    "baseUrl": ".",
+    "ignoreDeprecations": "6.0", // Silence TypeScript 6 deprecation diagnostics
     "paths": {
       "@/*": [
         "./src/*"
